@@ -2,6 +2,8 @@
 
 Aplicación móvil construida con Flutter que simula una conversación tipo chat. El flujo consiste en que la persona usuaria envía mensajes y la app responde automáticamente con un "sí" o "no" (acompañado de un gif) basado en la API pública [yesno.wtf](https://yesno.wtf/).
 
+Puedes descargar la aplicación desde [este enlace](https://drive.google.com/file/d/1P50OqJZusenJDZQaOm2Wm1yyzB74Pg1l/view?usp=sharing).
+
 ## Contenido
 - **Características principales**
 - **Arquitectura y organización**
